@@ -208,7 +208,7 @@
     /* Metadata Grid */
     .meta-grid {
       display: grid;
-      grid-template-columns: 1.8fr 1fr 0.9fr;
+      grid-template-columns: 1.45fr 1.45fr 0.75fr;
       gap: 10px;
       background: var(--fll-blue-light);
       border: 1px solid #bfdbfe;
@@ -223,11 +223,26 @@
     }
 
     .meta-label {
-      font-size: 7.5pt;
+      font-size: 7.4pt;
       font-weight: 700;
       text-transform: uppercase;
       letter-spacing: 0.04em;
       color: var(--fll-blue-dark);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 4px;
+    }
+
+    .field-picks {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 7pt;
+      font-weight: 700;
+      color: var(--ink);
+      text-transform: uppercase;
+      letter-spacing: 0.02em;
     }
 
     .meta-line {
@@ -237,14 +252,13 @@
 
     /* Instructions Banner */
     .instructions {
-      font-size: 8.2pt;
+      font-size: 7.8pt;
       color: var(--muted);
       display: flex;
       justify-content: space-between;
       align-items: center;
       gap: 8px;
       padding: 0 2px;
-      white-space: nowrap;
     }
 
     .instructions strong {
@@ -262,17 +276,17 @@
     .checklist-table {
       width: 100%;
       border-collapse: collapse;
-      font-size: 8.9pt;
+      font-size: 8.6pt;
     }
 
     .checklist-table th {
       background: #f1f5f9;
       color: var(--ink);
-      font-size: 7.6pt;
+      font-size: 7.5pt;
       font-weight: 700;
       text-transform: uppercase;
       letter-spacing: 0.04em;
-      padding: 4px 6px;
+      padding: 3.5px 6px;
       border: 1px solid var(--line);
       text-align: left;
     }
@@ -282,11 +296,22 @@
       padding: 3px 4px;
     }
 
+    .checklist-table th.col-group-a {
+      background: var(--fll-blue-light);
+      color: var(--fll-blue-dark);
+    }
+
+    .checklist-table th.col-group-b {
+      background: #e2e8f0;
+      color: var(--ink);
+      border-left: 2px solid var(--line-dark);
+    }
+
     .checklist-table th.col-sub {
-      width: 34px;
+      width: 36px;
       text-align: center;
-      font-size: 7.2pt;
-      padding: 2.5px 4px;
+      font-size: 7pt;
+      padding: 2px 3px;
       background: #f8fafc;
       color: var(--muted);
     }
@@ -294,25 +319,29 @@
     .checklist-table tr.section-row td {
       background: #e2e8f0;
       font-family: 'Space Grotesk', sans-serif;
-      font-size: 8.2pt;
+      font-size: 8pt;
       font-weight: 700;
       text-transform: uppercase;
       letter-spacing: 0.04em;
       color: var(--fll-blue-dark);
-      padding: 3.5px 8px;
+      padding: 3px 8px;
       border: 1px solid var(--line);
     }
 
     .checklist-table td {
-      padding: 4px 7px;
+      padding: 3.5px 7px;
       border: 1px solid var(--line);
       vertical-align: middle;
-      line-height: 1.22;
+      line-height: 1.18;
     }
 
     .checklist-table td.col-check {
       text-align: center;
-      padding: 4px 3px;
+      padding: 3.5px 3px;
+    }
+
+    .checklist-table .team-sep {
+      border-left: 2px solid var(--line-dark);
     }
 
     .box {
@@ -410,10 +439,10 @@
     }
 
     .log-table td {
-      padding: 5px 7px;
+      padding: 4px 7px;
       border-bottom: 1px solid var(--line);
       border-right: 1px solid var(--line);
-      height: 26px;
+      height: 22px;
       vertical-align: middle;
     }
 
@@ -421,8 +450,13 @@
       border-bottom: none;
     }
 
+    .col-team {
+      width: 9%;
+      text-align: center !important;
+    }
+
     .col-desc {
-      width: 66%;
+      width: 57%;
     }
 
     .col-act {
@@ -439,11 +473,11 @@
       color: var(--ink);
     }
 
-    /* Two-tier Sign-off + Slack QR Row */
+    /* Two-Team Sign-off + Slack QR Row */
     .signoff-grid {
       display: grid;
-      grid-template-columns: 1fr 1fr 1.05fr;
-      gap: 8px;
+      grid-template-columns: 1.15fr 1.15fr 0.88fr;
+      gap: 7px;
       margin-top: auto;
     }
 
@@ -456,9 +490,9 @@
     }
 
     .signoff-card-header {
-      padding: 4px 8px;
+      padding: 3.5px 8px;
       font-family: 'Space Grotesk', sans-serif;
-      font-size: 8pt;
+      font-size: 7.8pt;
       font-weight: 700;
       text-transform: uppercase;
       letter-spacing: 0.03em;
@@ -467,14 +501,14 @@
       align-items: center;
     }
 
-    .signoff-student .signoff-card-header {
+    .signoff-team-a .signoff-card-header {
       background: var(--fll-blue-light);
       color: var(--fll-blue-dark);
       border-bottom: 1.5px solid var(--ink);
     }
 
-    .signoff-mentor .signoff-card-header {
-      background: #f1f5f9;
+    .signoff-team-b .signoff-card-header {
+      background: #e2e8f0;
       color: var(--ink);
       border-bottom: 1.5px solid var(--ink);
     }
@@ -486,55 +520,70 @@
     }
 
     .slack-card-body {
-      padding: 6px 8px;
+      padding: 5px 7px;
       display: flex;
+      flex-direction: column;
       align-items: center;
-      gap: 8px;
+      justify-content: center;
+      text-align: center;
+      gap: 4px;
       flex: 1;
     }
 
     .slack-qr {
-      width: 68px;
-      height: 68px;
+      width: 62px;
+      height: 62px;
       flex-shrink: 0;
       border: 1px solid var(--line);
       border-radius: 3px;
     }
 
     .slack-info {
-      font-size: 7.4pt;
-      line-height: 1.3;
+      font-size: 7.1pt;
+      line-height: 1.25;
       color: var(--ink);
     }
 
     .slack-info strong {
       display: block;
-      font-size: 7.9pt;
-      margin-bottom: 2px;
+      font-size: 7.6pt;
+      margin-bottom: 1px;
       color: var(--fll-blue-dark);
     }
 
     .slack-url {
       font-family: 'Space Grotesk', monospace;
-      font-size: 6.7pt;
+      font-size: 6.3pt;
       color: var(--muted);
       word-break: break-all;
-      margin-top: 3px;
+      margin-top: 2px;
       display: block;
     }
 
     .signoff-body {
-      padding: 7px 8px 8px;
+      padding: 4px 7px 5px;
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+      flex: 1;
+    }
+
+    .sig-role-block {
       display: grid;
-      grid-template-columns: 1.35fr 0.65fr;
-      gap: 7px 9px;
+      grid-template-columns: 1.4fr 0.6fr;
+      gap: 3px 8px;
       align-items: end;
+    }
+
+    .sig-role-block + .sig-role-block {
+      border-top: 1px dashed var(--line);
+      padding-top: 4px;
     }
 
     .sig-field {
       display: flex;
       flex-direction: column;
-      gap: 2px;
+      gap: 1px;
     }
 
     .sig-field.full {
@@ -542,7 +591,7 @@
     }
 
     .sig-label {
-      font-size: 7.2pt;
+      font-size: 6.7pt;
       font-weight: 700;
       text-transform: uppercase;
       color: var(--muted);
@@ -550,8 +599,8 @@
     }
 
     .sig-line {
-      border-bottom: 1.3px solid var(--line-dark);
-      height: 17px;
+      border-bottom: 1.2px solid var(--line-dark);
+      height: 13px;
     }
 
     .sheet-footer {
@@ -624,22 +673,28 @@
     <!-- Metadata -->
     <section class="meta-grid" aria-label="Session Metadata">
       <div class="meta-field">
-        <span class="meta-label">Team Name &amp; Team #</span>
+        <span class="meta-label">
+          <span>Team A (Name &amp; #)</span>
+          <span class="field-picks"><span><span class="box-sm"></span>F1</span><span><span class="box-sm"></span>F2</span></span>
+        </span>
+        <div class="meta-line"></div>
+      </div>
+      <div class="meta-field">
+        <span class="meta-label">
+          <span>Team B (Name &amp; #)</span>
+          <span class="field-picks"><span><span class="box-sm"></span>F1</span><span><span class="box-sm"></span>F2</span></span>
+        </span>
         <div class="meta-line"></div>
       </div>
       <div class="meta-field">
         <span class="meta-label">Date</span>
         <div class="meta-line"></div>
       </div>
-      <div class="meta-field">
-        <span class="meta-label">Checkout Time</span>
-        <div class="meta-line"></div>
-      </div>
     </section>
 
     <div class="instructions">
-      <span><strong>2-Step Verification:</strong> Student Lead checks first; Mentor verifies before dismissal (F1 = Field 1, F2 = Field 2).</span>
-      <span class="legend-chip"><span class="box-sm"></span> = Verified OK</span>
+      <span><strong>2-Team Verification:</strong> Mark field(s) used (F1/F2) above. Each team checks what they verified &amp; signs with their time (staggered OK).</span>
+      <span class="legend-chip"><span class="box-sm"></span>OK &bull; <strong>&mdash;</strong> N/A</span>
     </div>
 
     <!-- Checklist -->
@@ -647,46 +702,46 @@
       <thead>
         <tr>
           <th rowspan="2">Inspection Item</th>
-          <th colspan="2" class="col-group">Student</th>
-          <th colspan="2" class="col-group">Mentor</th>
+          <th colspan="2" class="col-group col-group-a">Team A</th>
+          <th colspan="2" class="col-group col-group-b">Team B</th>
         </tr>
         <tr>
-          <th class="col-sub">F1</th>
-          <th class="col-sub">F2</th>
-          <th class="col-sub">F1</th>
-          <th class="col-sub">F2</th>
+          <th class="col-sub">Stu</th>
+          <th class="col-sub">Men</th>
+          <th class="col-sub team-sep">Stu</th>
+          <th class="col-sub">Men</th>
         </tr>
       </thead>
       <tbody>
         <tr class="section-row">
-          <td colspan="5">1. Field &amp; Mission Models (Check Each Field Used)</td>
+          <td colspan="5">1. Field &amp; Mission Models (Verify for Field(s) Marked Above)</td>
         </tr>
         <tr>
           <td><strong>Are all mission elements on the field?</strong> <span class="item-note">(If missing &amp; not found, log below)</span></td>
           <td class="col-check"><span class="box"></span></td>
           <td class="col-check"><span class="box"></span></td>
-          <td class="col-check"><span class="box"></span></td>
+          <td class="col-check team-sep"><span class="box"></span></td>
           <td class="col-check"><span class="box"></span></td>
         </tr>
         <tr>
           <td><strong>Are any elements broken or detached?</strong> <span class="must-tag">Must Fix Before Leaving</span></td>
           <td class="col-check"><span class="box"></span></td>
           <td class="col-check"><span class="box"></span></td>
-          <td class="col-check"><span class="box"></span></td>
+          <td class="col-check team-sep"><span class="box"></span></td>
           <td class="col-check"><span class="box"></span></td>
         </tr>
         <tr>
           <td><strong>Are the playing fields clean?</strong> <span class="item-note">(Mats wiped/clear, dual-lock secure, nothing left on mat)</span></td>
           <td class="col-check"><span class="box"></span></td>
           <td class="col-check"><span class="box"></span></td>
-          <td class="col-check"><span class="box"></span></td>
+          <td class="col-check team-sep"><span class="box"></span></td>
           <td class="col-check"><span class="box"></span></td>
         </tr>
         <tr>
           <td><strong>Loose LEGO sweep completed</strong> <span class="item-note">(Check under &amp; around tables for stray parts <em>before</em> sweeping)</span></td>
           <td class="col-check"><span class="box"></span></td>
           <td class="col-check"><span class="box"></span></td>
-          <td class="col-check"><span class="box"></span></td>
+          <td class="col-check team-sep"><span class="box"></span></td>
           <td class="col-check"><span class="box"></span></td>
         </tr>
 
@@ -695,28 +750,38 @@
         </tr>
         <tr>
           <td><strong>Are the field tables put back correctly?</strong> <span class="item-note">(Aligned, braked if applicable, walkways clear)</span></td>
-          <td colspan="2" class="col-check"><span class="box"></span></td>
-          <td colspan="2" class="col-check"><span class="box"></span></td>
+          <td class="col-check"><span class="box"></span></td>
+          <td class="col-check"><span class="box"></span></td>
+          <td class="col-check team-sep"><span class="box"></span></td>
+          <td class="col-check"><span class="box"></span></td>
         </tr>
         <tr>
           <td><strong>Are foldable tables clean and put away?</strong> <span class="item-note">(Wiped down, folded safely, stored)</span></td>
-          <td colspan="2" class="col-check"><span class="box"></span></td>
-          <td colspan="2" class="col-check"><span class="box"></span></td>
+          <td class="col-check"><span class="box"></span></td>
+          <td class="col-check"><span class="box"></span></td>
+          <td class="col-check team-sep"><span class="box"></span></td>
+          <td class="col-check"><span class="box"></span></td>
         </tr>
         <tr>
           <td><strong>Are all chairs put back?</strong> <span class="item-note">(Pushed in or stacked neatly in designated area)</span></td>
-          <td colspan="2" class="col-check"><span class="box"></span></td>
-          <td colspan="2" class="col-check"><span class="box"></span></td>
+          <td class="col-check"><span class="box"></span></td>
+          <td class="col-check"><span class="box"></span></td>
+          <td class="col-check team-sep"><span class="box"></span></td>
+          <td class="col-check"><span class="box"></span></td>
         </tr>
         <tr>
           <td><strong>Are the floors swept and cleaned?</strong> <span class="item-note">(Broom &amp; dustpan returned to storage)</span></td>
-          <td colspan="2" class="col-check"><span class="box"></span></td>
-          <td colspan="2" class="col-check"><span class="box"></span></td>
+          <td class="col-check"><span class="box"></span></td>
+          <td class="col-check"><span class="box"></span></td>
+          <td class="col-check team-sep"><span class="box"></span></td>
+          <td class="col-check"><span class="box"></span></td>
         </tr>
         <tr>
           <td><strong>Is all garbage &amp; recycling put away?</strong> <span class="item-note">(Bins emptied if full; no wrappers/bottles left)</span></td>
-          <td colspan="2" class="col-check"><span class="box"></span></td>
-          <td colspan="2" class="col-check"><span class="box"></span></td>
+          <td class="col-check"><span class="box"></span></td>
+          <td class="col-check"><span class="box"></span></td>
+          <td class="col-check team-sep"><span class="box"></span></td>
+          <td class="col-check"><span class="box"></span></td>
         </tr>
 
         <tr class="section-row">
@@ -724,23 +789,31 @@
         </tr>
         <tr>
           <td><strong>Robots, hubs &amp; batteries</strong> <span class="item-note">(Powered off, plugged in to charge, stored safely)</span></td>
-          <td colspan="2" class="col-check"><span class="box"></span></td>
-          <td colspan="2" class="col-check"><span class="box"></span></td>
+          <td class="col-check"><span class="box"></span></td>
+          <td class="col-check"><span class="box"></span></td>
+          <td class="col-check team-sep"><span class="box"></span></td>
+          <td class="col-check"><span class="box"></span></td>
         </tr>
         <tr>
           <td><strong>Parts bins, tools &amp; laptops</strong> <span class="item-note">(Lids closed, kits/chargers/tools returned to storage)</span></td>
-          <td colspan="2" class="col-check"><span class="box"></span></td>
-          <td colspan="2" class="col-check"><span class="box"></span></td>
+          <td class="col-check"><span class="box"></span></td>
+          <td class="col-check"><span class="box"></span></td>
+          <td class="col-check team-sep"><span class="box"></span></td>
+          <td class="col-check"><span class="box"></span></td>
         </tr>
         <tr>
-          <td><strong>Displays, lights &amp; doors</strong> <span class="item-note">(Screens/TV off, lights off, doors closed/secured)</span></td>
-          <td colspan="2" class="col-check"><span class="box"></span></td>
-          <td colspan="2" class="col-check"><span class="box"></span></td>
+          <td><strong>Displays, lights &amp; doors</strong> <span class="item-note">(Screens/TV off, lights off, doors closed/secured by final team)</span></td>
+          <td class="col-check"><span class="box"></span></td>
+          <td class="col-check"><span class="box"></span></td>
+          <td class="col-check team-sep"><span class="box"></span></td>
+          <td class="col-check"><span class="box"></span></td>
         </tr>
         <tr>
-          <td><strong>Photo proof posted to Slack before leaving</strong> <span class="must-tag">Required</span> <span class="item-note">(Photo of this <strong>checklist</strong> + <strong>fields</strong> via QR below)</span></td>
-          <td colspan="2" class="col-check"><span class="box"></span></td>
-          <td colspan="2" class="col-check"><span class="box"></span></td>
+          <td><strong>Photo proof posted to Slack before leaving</strong> <span class="must-tag">Required</span> <span class="item-note">(Final team posts <strong>checklist</strong> + <strong>fields</strong> photo via QR)</span></td>
+          <td class="col-check"><span class="box"></span></td>
+          <td class="col-check"><span class="box"></span></td>
+          <td class="col-check team-sep"><span class="box"></span></td>
+          <td class="col-check"><span class="box"></span></td>
         </tr>
       </tbody>
     </table>
@@ -754,6 +827,7 @@
       <table class="log-table">
         <thead>
           <tr>
+            <th class="col-team">Team</th>
             <th class="col-desc">Abnormality / Missing Part / Damage Description (Note F1 or F2)</th>
             <th class="col-act">Action / Status</th>
           </tr>
@@ -761,17 +835,21 @@
         <tbody>
           <tr>
             <td></td>
-            <td><div class="chk-group"><span><span class="box-sm"></span>Fixed</span><span><span class="box-sm"></span>Replace</span><span><span class="box-sm"></span>Follow-Up</span></div></td>
-          </tr>
-          <tr>
             <td></td>
             <td><div class="chk-group"><span><span class="box-sm"></span>Fixed</span><span><span class="box-sm"></span>Replace</span><span><span class="box-sm"></span>Follow-Up</span></div></td>
           </tr>
           <tr>
             <td></td>
+            <td></td>
             <td><div class="chk-group"><span><span class="box-sm"></span>Fixed</span><span><span class="box-sm"></span>Replace</span><span><span class="box-sm"></span>Follow-Up</span></div></td>
           </tr>
           <tr>
+            <td></td>
+            <td></td>
+            <td><div class="chk-group"><span><span class="box-sm"></span>Fixed</span><span><span class="box-sm"></span>Replace</span><span><span class="box-sm"></span>Follow-Up</span></div></td>
+          </tr>
+          <tr>
+            <td></td>
             <td></td>
             <td><div class="chk-group"><span><span class="box-sm"></span>Fixed</span><span><span class="box-sm"></span>Replace</span><span><span class="box-sm"></span>Follow-Up</span></div></td>
           </tr>
@@ -779,61 +857,92 @@
       </table>
     </section>
 
-    <!-- Two-Tier Verification Sign-Off -->
+    <!-- Two-Team Verification Sign-Off -->
     <section class="signoff-grid" aria-label="Sign-Off Verification">
-      <div class="signoff-card signoff-student">
+      <div class="signoff-card signoff-team-a">
         <div class="signoff-card-header">
-          <span>Step 1: Student Lead</span>
-          <span>First Check</span>
+          <span>Team A Sign-Off</span>
+          <span>Stu + Mentor</span>
         </div>
         <div class="signoff-body">
-          <div class="sig-field">
-            <span class="sig-label">Student Name</span>
-            <div class="sig-line"></div>
+          <div class="sig-role-block">
+            <div class="sig-field">
+              <span class="sig-label">Student Lead Name</span>
+              <div class="sig-line"></div>
+            </div>
+            <div class="sig-field">
+              <span class="sig-label">Time</span>
+              <div class="sig-line"></div>
+            </div>
+            <div class="sig-field full">
+              <span class="sig-label">Student Signature</span>
+              <div class="sig-line"></div>
+            </div>
           </div>
-          <div class="sig-field">
-            <span class="sig-label">Time</span>
-            <div class="sig-line"></div>
-          </div>
-          <div class="sig-field full">
-            <span class="sig-label">Signature</span>
-            <div class="sig-line"></div>
+          <div class="sig-role-block">
+            <div class="sig-field">
+              <span class="sig-label">Mentor Name</span>
+              <div class="sig-line"></div>
+            </div>
+            <div class="sig-field">
+              <span class="sig-label">Time</span>
+              <div class="sig-line"></div>
+            </div>
+            <div class="sig-field full">
+              <span class="sig-label">Mentor Signature</span>
+              <div class="sig-line"></div>
+            </div>
           </div>
         </div>
       </div>
 
-      <div class="signoff-card signoff-mentor">
+      <div class="signoff-card signoff-team-b">
         <div class="signoff-card-header">
-          <span>Step 2: Mentor Sign-Off</span>
-          <span>Final Check</span>
+          <span>Team B Sign-Off</span>
+          <span>Stu + Mentor</span>
         </div>
         <div class="signoff-body">
-          <div class="sig-field">
-            <span class="sig-label">Mentor Name</span>
-            <div class="sig-line"></div>
+          <div class="sig-role-block">
+            <div class="sig-field">
+              <span class="sig-label">Student Lead Name</span>
+              <div class="sig-line"></div>
+            </div>
+            <div class="sig-field">
+              <span class="sig-label">Time</span>
+              <div class="sig-line"></div>
+            </div>
+            <div class="sig-field full">
+              <span class="sig-label">Student Signature</span>
+              <div class="sig-line"></div>
+            </div>
           </div>
-          <div class="sig-field">
-            <span class="sig-label">Time</span>
-            <div class="sig-line"></div>
-          </div>
-          <div class="sig-field full">
-            <span class="sig-label">Signature</span>
-            <div class="sig-line"></div>
+          <div class="sig-role-block">
+            <div class="sig-field">
+              <span class="sig-label">Mentor Name</span>
+              <div class="sig-line"></div>
+            </div>
+            <div class="sig-field">
+              <span class="sig-label">Time</span>
+              <div class="sig-line"></div>
+            </div>
+            <div class="sig-field full">
+              <span class="sig-label">Mentor Signature</span>
+              <div class="sig-line"></div>
+            </div>
           </div>
         </div>
       </div>
 
       <div class="signoff-card signoff-slack">
         <div class="signoff-card-header">
-          <span>Step 3: Slack Photo Upload</span>
-          <span>Scan QR</span>
+          <span>Slack Photo</span>
+          <span>Final Team</span>
         </div>
         <div class="slack-card-body">
           <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 35 35" class="slack-qr" role="img" aria-label="QR code to ATAA Slack channel"><path fill="#fff" d="M0 0h35v35h-35z"/><path stroke="#0f172a" d="M1 1.5h7m2 0h4m1 0h1m3 0h1m2 0h1m2 0h1m1 0h7m-33 1h1m5 0h1m1 0h1m2 0h1m1 0h2m2 0h1m2 0h1m1 0h1m1 0h1m1 0h1m5 0h1m-33 1h1m1 0h3m1 0h1m1 0h2m1 0h1m1 0h1m3 0h3m1 0h1m1 0h2m1 0h1m1 0h3m1 0h1m-33 1h1m1 0h3m1 0h1m1 0h1m1 0h1m1 0h1m13 0h1m1 0h3m1 0h1m-33 1h1m1 0h3m1 0h1m3 0h3m2 0h1m1 0h2m2 0h4m1 0h1m1 0h3m1 0h1m-33 1h1m5 0h1m3 0h2m1 0h1m2 0h3m1 0h1m5 0h1m5 0h1m-33 1h7m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h7m-25 1h3m3 0h1m9 0h1m-25 1h1m5 0h1m1 0h1m1 0h1m1 0h7m6 0h2m2 0h3m-31 1h3m1 0h1m1 0h1m4 0h1m1 0h2m2 0h2m3 0h2m3 0h3m-31 1h3m1 0h3m5 0h1m2 0h2m1 0h1m1 0h1m7 0h1m1 0h2m-29 1h1m1 0h1m1 0h5m2 0h1m7 0h1m1 0h7m1 0h1m-32 1h1m2 0h1m1 0h3m1 0h2m1 0h9m1 0h1m2 0h3m3 0h1m-32 1h3m1 0h1m1 0h6m1 0h1m1 0h2m2 0h1m1 0h1m4 0h1m1 0h4m-30 1h1m1 0h3m6 0h1m2 0h1m1 0h1m1 0h1m2 0h4m1 0h3m-31 1h5m3 0h1m1 0h1m1 0h3m2 0h2m3 0h1m1 0h1m2 0h3m1 0h1m-33 1h1m3 0h3m2 0h2m2 0h2m2 0h1m1 0h1m4 0h2m1 0h3m2 0h1m-33 1h1m4 0h1m1 0h2m2 0h2m2 0h9m2 0h1m2 0h4m-33 1h2m2 0h4m1 0h2m1 0h1m2 0h1m3 0h5m1 0h1m1 0h1m1 0h2m1 0h1m-33 1h1m3 0h1m3 0h3m4 0h4m1 0h1m3 0h3m1 0h4m-32 1h2m1 0h1m1 0h2m2 0h2m1 0h3m1 0h1m2 0h3m2 0h2m2 0h2m2 0h1m-33 1h1m1 0h1m2 0h1m1 0h2m1 0h2m4 0h1m1 0h1m1 0h1m1 0h1m2 0h2m1 0h1m1 0h1m-31 1h1m1 0h5m1 0h1m2 0h1m2 0h5m1 0h3m5 0h2m1 0h1m-32 1h1m2 0h2m3 0h6m11 0h1m4 0h3m-33 1h4m1 0h5m1 0h3m1 0h2m2 0h2m1 0h1m1 0h6m-22 1h2m1 0h1m2 0h2m2 0h3m3 0h1m3 0h1m1 0h1m1 0h1m-33 1h7m2 0h4m1 0h3m1 0h1m1 0h2m1 0h2m1 0h1m1 0h1m1 0h2m-32 1h1m5 0h1m2 0h2m2 0h1m5 0h2m1 0h3m3 0h3m1 0h1m-33 1h1m1 0h3m1 0h1m5 0h2m4 0h1m2 0h1m2 0h6m2 0h1m-33 1h1m1 0h3m1 0h1m2 0h2m1 0h1m3 0h2m2 0h2m2 0h2m1 0h3m2 0h1m-33 1h1m1 0h3m1 0h1m5 0h2m2 0h1m3 0h1m3 0h1m2 0h2m2 0h2m-33 1h1m5 0h1m5 0h1m1 0h3m2 0h2m3 0h1m2 0h4m-31 1h7m1 0h2m4 0h1m2 0h1m1 0h2m1 0h4m1 0h1m2 0h2"/></svg>
           <div class="slack-info">
             <strong>Post Before Leaving:</strong>
-            &bull; Photo of this checklist<br>
-            &bull; Photo of playing fields
+            Photo of this checklist<br>+ photo of playing fields
             <span class="slack-url">ataa2014.slack.com/archives/C0CKQMFQ4SX</span>
           </div>
         </div>
@@ -843,7 +952,7 @@
     <footer class="sheet-footer">
       <span>ATAA &mdash; Alberta Tech Alliance Association</span>
       <span>File completed sheet in the Mentor Binder at end of session.</span>
-      <span>Version: <strong>v1.1</strong> &bull; ID: <strong class="serial-num">PF-001</strong></span>
+      <span>Version: <strong>v1.2</strong> &bull; ID: <strong class="serial-num">PF-001</strong></span>
     </footer>
   </main>
   </div>
