@@ -19,6 +19,8 @@ Detailed, minute-by-minute meeting agendas with materials checklists, Team Roles
 | **Session 7** | Nov 8, 2026 | **Script Drafting, Presentation Board Build, Swag & Core Mission Logic**<br/>Writing 5-min script; assembling physical trifold; finalizing team buttons/stickers. | [📖 View Plan](plan/sessions/2026-nov-08.md) |
 | **Session 8** | Nov 15, 2026 | **Mid-Month Checkpoint, Full Script Read-Through & Flex Buffer**<br/>Standing script rehearsal & prop audit; reach mission go/no-go gate; 25m catch-up flex. | [📖 View Plan](plan/sessions/2026-nov-15.md) |
 | **Session 9** | Nov 22, 2026 | **Tiger Team Sprint, Robot Shipping Prep & Bag-and-Tag**<br/>Robot shipping prep, attachments & jigs, Google Drive backup (no USBs/OPSEC), logo lock, team celly & bag-and-tag. | [📖 View Plan](plan/sessions/2026-nov-22.md) |
+| **🎄 Qualifiers Prep** | Dec 2026 – Jan 2027 | **Southern Alberta Qualifiers & Holiday Prep Plan**<br/>Master judging readiness checklist, Dec/Jan regular session countdown, and 3 optional holiday interim sessions. | [📖 View Plan](plan/sessions/proposal-plan-holidays.md) |
+| **💛 Core Values** | Dec 2026 – Jan 2027 | **Core Values Mentor Setup Plan**<br/>3-Pod anchor system for 9 youth members, "Pass the Mic" rule, 45-min workshop drill, and top 6 judge Q&A targets. | [📖 View Plan](plan/sessions/core-values-plan.md) |
 | **🏆 Event** | **Nov 29, 2026** | **Official FIRST LEGO League Tournament Event Day!** | [📅 Master Schedule](plan/schedule.md) |
 
 ---
