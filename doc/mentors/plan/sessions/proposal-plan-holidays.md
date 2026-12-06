@@ -14,7 +14,7 @@ In FIRST LEGO League, a single 30-minute judging session evaluates **Innovation 
 1. **Team Welcome / Icebreaker (~2 min):** Judges ask how the team formed and set the stage.
 2. **Innovation Project Presentation (5 min max) + Q&A (5 min):** Live presentation (no projectors provided; bring physical prototypes, samples, visual boards, or an offline laptop/tablet) followed by judge Q&A.
 3. **Robot Design Explanation (5 min max) + Q&A (5 min):** Explaining the engineering, build, and code process (not running a full match demo) followed by judge Q&A.
-4. **Core Values Reflection & Feedback (~8 min):** Evaluated continuously throughout the entire room session (plus Gracious Professionalism scores from referees at the Robot Game table), concluding with reflection questions and verbal feedback.
+4. **Core Values Reflection & Feedback (~8 min):** Evaluated continuously throughout the entire room session—including **⚙️ gear-icon questions** on both the **Innovation Project** and **Robot Design** rubrics (whose scores apply directly to Core Values)—plus Gracious Professionalism scores from referees at the Robot Game table, concluding with reflection questions and verbal feedback.
 
 > **Note:** Teams do **not** leave binders or engineering notebooks with the judges. Everything evaluated on the rubric must be shown or spoken during the 30-minute session.
 
@@ -36,11 +36,12 @@ In FIRST LEGO League, a single 30-minute judging session evaluates **Innovation 
 - [ ] **Iterate:** Document and explain at least 2–3 specific hardware or software failures that were tested, debugged, and improved (using before/after photos or physical prototype parts).
 - [ ] **Communicate:** Prepare an **under-5-minute** walkthrough of the engineering process (focusing on *how* and *why* it was built, not just narrating a match) where every student speaks.
 
-### Core Values (Evaluated Across Judging + Robot Game Table)
+### Core Values (Evaluated Across Judging Rubrics + Robot Game Table)
+- [ ] **Gear-Icon Rubric Items (Project & Robot Design):** Double-check all **⚙️ gear-icon** questions on both the Innovation Project and Robot Design rubrics—those scores directly feed into the team's Core Values score.
 - [ ] **Discovery & Innovation:** Prepare examples of new skills learned outside of scoring points and creative pivots made when stuck.
 - [ ] **Impact & Inclusion:** Ensure balanced speaking time across both presentations and Q&A so every team member contributes visibly.
 - [ ] **Teamwork & Fun:** Prepare a concise story about how the team resolved a disagreement or overcame a setback, plus visible team identity (team shirts, cheer, or 3D-printed team coins/swag).
-- [ ] **Gracious Professionalism:** Practice pre-match calm/focus (e.g., B.O.T.S. checklist) and positive table etiquette—referee scores after every Robot Game match feed directly into Core Values rankings.
+- [ ] **Gracious Professionalism:** Practice pre-match calm/focus (e.g., B.O.T.S. checklist) and positive table etiquette with **up to 4 technicians/drivers** at the table at a time—referee scores after every Robot Game match feed directly into Core Values rankings.
 
 ### Administrative & Day-Of Logistics
 - [ ] **Consent & Release Forms:** Verify every youth member has a signed FIRST Consent & Release form completed in the dashboard prior to check-in.

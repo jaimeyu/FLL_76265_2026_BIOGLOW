@@ -8,10 +8,10 @@
 
 ## 1. How Core Values Is Evaluated
 
-In FIRST LEGO League, **Core Values does not have a standalone 5-minute presentation**. Instead, judges evaluate Core Values continuously across three touchpoints in the 30-minute judging session, plus referee scores at the Robot Game table:
+In FIRST LEGO League, **Core Values does not have a standalone 5-minute presentation**. Instead, judges evaluate Core Values continuously across three touchpoints in the 30-minute judging session, **directly through both the Innovation Project and Robot Design rubrics**, plus referee scores at the Robot Game table:
 
 1. **The ~2-Minute Team Welcome (Room Entry):** How the team enters, lines up, introduces themselves, and answers the opening icebreaker.
-2. **Observation During Both Presentations:** How all 9 students share the floor, support teammates who lose their place, and transition smoothly between Innovation Project and Robot Design.
+2. **Observation & Gear-Icon Rubric Scoring During Both Presentations:** Core Values is scored directly from both the **Innovation Project** and **Robot Design** rubrics—any rubric question marked with a **⚙️ gear icon** counts toward the team's Core Values score as well. Judges also watch how all 9 students share the floor, support teammates who lose their place, and transition smoothly between presentations.
 3. **The ~3-Minute Core Values Reflection Q&A + Robot Table Scores:** Dedicated closing reflection questions in the judging room, combined with referee **Gracious Professionalism** scores (2, 3, or 4 points) from every Robot Game match.
 
 > **Key Mentor Challenge (9-Member Team):** With 9 students in a small judging room, the primary risks are either 2–3 vocal students dominating every answer or awkward silence while everyone waits for someone else to speak.
@@ -46,8 +46,8 @@ Train students that when a judge asks a general question:
 * **Silent Rescue Protocol:** If a teammate forgets a line, the person standing next to them smoothly steps in with *"To build on what [Name] was saying..."* rather than correcting them out loud.
 
 ### Touchpoint 3: Robot Game Table Etiquette (Gracious Professionalism)
-* **Pre-Match:** Run the **B.O.T.S.** pre-match checklist calmly in the queue; wish good luck / fist-bump the opposing table and the referee before the countdown.
-* **Post-Match:** Thank the referee *before* calmly asking any scoring question (only the 2 active table technicians speak to the referee—never mentors or teammates on the sidelines).
+* **Pre-Match:** Up to **4 technicians/drivers** are allowed at the table at a time. Run the **B.O.T.S.** pre-match checklist calmly in the queue; wish good luck / fist-bump the opposing table and the referee before the countdown.
+* **Post-Match:** Thank the referee *before* calmly asking any scoring question (only the active table technicians/drivers—up to 4 at the table—speak to the referee, never mentors or teammates on the sidelines).
 
 ---
 
